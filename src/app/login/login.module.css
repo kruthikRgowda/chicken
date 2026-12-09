@@ -4,10 +4,10 @@
    ========================================================================== */
 
 .pageContainer {
-  --bg-base: #080c0d;
-  --card-bg: rgba(13, 20, 22, 0.8);
-  --card-border: rgba(16, 185, 129, 0.12);
-  --card-border-hover: rgba(16, 185, 129, 0.4);
+  --bg-base: #0000ff;
+  --card-bg: rgba(18, 20, 29, 0.75);
+  --card-border: rgba(255, 255, 255, 0.08);
+  --card-border-hover: rgba(99, 102, 241, 0.35);
   
   --primary: #10b981;
   --primary-hover: #059669;
@@ -51,8 +51,8 @@
   position: absolute;
   inset: 0;
   background-image: 
-    radial-gradient(rgba(16, 185, 129, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(8, 12, 13, 0.3), rgba(8, 12, 13, 0.96));
+    radial-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 0, 255, 0.2), rgba(0, 0, 255, 0.95));
   background-size: 32px 32px, 100% 100%;
   pointer-events: none;
   z-index: 1;
